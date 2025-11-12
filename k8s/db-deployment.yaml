@@ -38,4 +38,5 @@ spec:
               mountPath: /var/lib/postgresql/data
       volumes:
         - name: db-storage
-          emptyDir: {}
+          persistentVolumeClaim:
+            claimName: lab5-pvc
